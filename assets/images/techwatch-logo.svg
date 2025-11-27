@@ -1,0 +1,14 @@
+<svg width="150" height="40" viewBox="0 0 150 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="150" height="40" rx="5" fill="#00d4ff"/>
+  
+  <!-- Watch Icon -->
+  <circle cx="20" cy="20" r="8" fill="#1a1a2e" stroke="#fff" stroke-width="1"/>
+  <circle cx="20" cy="20" r="6" fill="none" stroke="#fff" stroke-width="1"/>
+  <line x1="20" y1="20" x2="20" y2="16" stroke="#fff" stroke-width="1"/>
+  <line x1="20" y1="20" x2="23" y2="20" stroke="#fff" stroke-width="1"/>
+  
+  <!-- Text -->
+  <text x="35" y="15" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1a1a2e">TechWatch</text>
+  <text x="35" y="28" font-family="Arial, sans-serif" font-size="8" fill="#1a1a2e">PRO</text>
+</svg>

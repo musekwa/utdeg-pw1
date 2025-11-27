@@ -1,0 +1,51 @@
+/* Responsive Design - Media Queries */
+@media (max-width: 768px) {
+  #header {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  #nav-bar {
+    margin-top: 15px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  #hero h1 {
+    font-size: 2em;
+  }
+
+  #hero p {
+    font-size: 1em;
+  }
+
+  #video {
+    height: 250px;
+  }
+
+  .features-container {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  #header {
+    padding: 10px 15px;
+  }
+
+  #hero {
+    padding: 60px 15px;
+  }
+
+  #hero h1 {
+    font-size: 1.5em;
+  }
+
+  .price {
+    font-size: 2em;
+  }
+}

@@ -1,0 +1,20 @@
+/* Video Section Styles */
+#how-it-works {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+#how-it-works h2 {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+}
+
+#video {
+  max-width: 800px;
+  width: 100%;
+  height: 450px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
